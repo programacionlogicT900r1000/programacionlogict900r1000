@@ -30,13 +30,6 @@ GET /v1/crypto?coin=bitcoin
 GET /v1/weather?lat=-31.4135&lon=-64.1810
 
 ```
-
----
-
-## 🚀 Ecosystem Access
-
-* **Protocol Schema:** `[https://agentix.api/llms.txt](https://agentix.api/llms.txt)`
-* **Routing Layer:** [Access via RapidAPI Hub](https://rapidapi.com/user/Agentixapi)
   
 
 ---
